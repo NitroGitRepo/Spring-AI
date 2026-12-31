@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: spring-openai-demo
+  ai:
+    model:
+      #chat: ollama
+    openai:
+      api-key: ${OPENAI_API_KEY}
+    google:
+      genai:
+        api-key: ${GOOGLE_GENAI_API_KEY}
+    anthropic:
+      api-key:
+
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: qwen3:30b
+      #model: dolphin3:latest
+      #model: llama3.2-vision:11b
+      #model: llama3.2:1b
+
+server:
+  port: 8080
+
+
+
